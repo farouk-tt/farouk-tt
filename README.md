@@ -3,10 +3,10 @@ Currently studying cybersecurity at FHICT
 
 I self-host a few services on an Ubuntu home server:
 
-- **Media** — Jellyfin + Sonarr/Radarr behind Traefik
-- **Photos** — Immich
-- **Location history** — Dawarich (Google Timeline replacement)
-- **Monitoring** — Beszel
+- **Media** - Jellyfin + Sonarr/Radarr behind Traefik
+- **Photos** - Immich
+- **Location** - Dawarich
+- **Monitoring** - Beszel
 
 All reachable over Tailscale.
 
