@@ -11,7 +11,4 @@
 ###
 
 <h1 align="center">hey, I'm Farouk</h1>
-
-<p align="center">
-  Currently being taught ENISA roles<br>
-</p>
+<h2 align="center">currently a student at FHICT, Eindhoven</h2>
